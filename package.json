@@ -34,7 +34,7 @@
   "license": "MIT",
   "dependencies": {
     "@azure/openai": "^2.0.0",
-    "@modelcontextprotocol/sdk": "^1.32.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "botbuilder": "^4.22.0",
     "botbuilder-azure": "^4.22.0",
     "cors": "^2.8.5",
@@ -46,15 +46,15 @@
   "devDependencies": {
     "@types/cors": "^2.8.17",
     "@types/express": "^5.0.6",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "@types/uuid": "^11.0.0",
-    "concurrently": "^10.0.6",
-    "dotenv": "^18.0.7",
-    "eslint": "^10.12.0",
-    "marked": "^18.1.1",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.4",
-    "vitest": "^5.0.5"
+    "concurrently": "^10.1.0",
+    "dotenv": "^18.0.10",
+    "eslint": "^10.17.0",
+    "marked": "^18.4.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   }
 }
